@@ -1,0 +1,21 @@
+{
+  "admin": {
+    "password": "$2b$12$Zc1XX.vdPBTBMdeqdoy42O8lfCIh294Dslx9ICr78CoVHQ2kMOnb6",
+    "permissions": [
+      "run_analysis",
+      "manage_users"
+    ]
+  },
+  "sandro": {
+    "password": "$2b$12$zBsH6LmSFMrpAa1uRsA43ODWao9fqi0koEuVNzMX.Z7TBHV7KyfQW",
+    "permissions": [
+      "run_analysis"
+    ]
+  },
+  "1": {
+    "password": "$2b$12$qTNsY8dz4d55VnqffD2uFu0TyHkbsA2GglPxx/ic9dqjl87eyhi86",
+    "permissions": [
+      "run_analysis"
+    ]
+  }
+}

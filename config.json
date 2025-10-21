@@ -1,0 +1,65 @@
+{
+  "SECURITY": {
+    "ADMIN_USER": "admin"
+  },
+  "FISCAL_RULES": {
+    "TOLERANCIA_VALOR": 0.03,
+    "CFOP_SEM_CREDITO_ICMS": [
+      "1556", "2556", "1407", "2407", "1551", "2551", "1406", "2406",
+      "1403", "2403", "1653", "2653"
+    ],
+    "CFOP_SEM_CREDITO_IPI": [
+      "1102", "2102", "1403", "2403", "1556", "2556", "1407", "2407",
+      "1551", "2551", "1406", "2406", "1653", "2653"
+    ]
+  },
+  "UI_THEME": {
+    "THEME_NAME": "MassucattiDark",
+    "FONT_FAMILY": "Segoe UI",
+    "APP_ICON_NAME": "cropped-Icon.ico",
+    "BTN_COLORS": {
+      "main": {
+        "normal": "#005283",
+        "hover": "#8cd6f1",
+        "disabled": "#4A4A4A"
+      },
+      "admin": {
+        "normal": "#a9dfee",
+        "hover": "#FFFFFF",
+        "disabled": "#4A4A4A"
+      },
+      "exit": {
+        "normal": "#4B5563",
+        "hover": "#6B7280",
+        "disabled": "#374151"
+      },
+      "add": {
+        "normal": "#38A169",
+        "hover": "#2F855A"
+      },
+      "delete": {
+        "normal": "#E53E3E",
+        "hover": "#C53030"
+      }
+    },
+    "THEME_DEFINITION": {
+      "BACKGROUND": "#0F172A",
+      "TEXT": "#FAFAFA",
+      "INPUT": "#1E293B",
+      "TEXT_INPUT": "#FAFAFA",
+      "SCROLL": "#1E293B",
+      "BUTTON": [
+        "#FAFAFA",
+        "#005283"
+      ],
+      "PROGRESS": [
+        "#005283",
+        "#1E293B"
+      ],
+      "BORDER": 1,
+      "SLIDER_DEPTH": 0,
+      "PROGRESS_DEPTH": 0
+    }
+  }
+}
+
