@@ -1,10 +1,14 @@
 import sys
-import FreeSimpleGUI as sg
 from pathlib import Path
+
+# Adiciona a pasta raiz do projeto ao sys.path para garantir que o módulo 'app' seja encontrado
+sys.path.append(str(Path(__file__).parent.absolute()))
+
+import FreeSimpleGUI as sg
 import json
 
-# Importa as classes da nova estrutura
-from app.config import ConfigLoader
+# Importa as classes da nova estrutura, dentro da pasta 'app'
+from app.logic.config import ConfigLoader
 from app.ui.login_window import LoginWindow
 from app.ui.menu_window import MenuWindow
 
@@ -16,15 +20,15 @@ class App:
         """Inicializa a aplicação, carregando configurações e definindo o tema."""
         self.config: ConfigLoader | None = None
         self.username: str | None = None
-        
+
         try:
             # Carrega a configuração
             self.config = ConfigLoader()
-            
+
             # Define o tema globalmente ANTES de criar qualquer janela
             sg.theme_add_new(self.config.theme_name, self.config.theme_definition)
             sg.theme(self.config.theme_name)
-            
+
         except FileNotFoundError:
             sg.popup_error(
                 f"Erro Crítico: 'config.json' não encontrado.\n"
@@ -69,7 +73,7 @@ class App:
             if not wants_to_logout:
                 # Usuário fechou a janela do menu, encerra a aplicação
                 break
-            
+
             # Se wants_to_logout for True, o loop reinicia,
             # voltando para a janela de login.
 
